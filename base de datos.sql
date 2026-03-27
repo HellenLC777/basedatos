@@ -1,0 +1,7 @@
+CREATE DATABASE company;
+USE company;
+
+CREATE TABLE usuarios(
+id INT AUTO_INCREMENT PRIMARY KEY NOT NULL,
+nombre TEXT
+);
